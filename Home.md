@@ -1,5 +1,6 @@
 Work in progress collection of learnings of tornadofx and comparison to Android!
 
+```
 Android:
 Major Framework Components:
     Application
@@ -98,4 +99,4 @@ Javafx/TornadoFX:
             }
         }
 
-
+```
