@@ -1,4 +1,7 @@
 ### Useful references:
+#### JavaFX Layouts
+https://edencoding.com/javafx-layouts/
+
 #### MigLayout (CSS Grid alternative):
 - https://github.com/mikaelgrev/miglayout
 - http://www.miglayout.com/mavensite/docs/QuickStart.pdf
